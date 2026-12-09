@@ -7,8 +7,6 @@ Belo Horizonte, MG. Faço sites, sistemas e cuido dos servidores onde eles rodam
 - **Sistemas** internos e apps web: painéis, CRMs, check-in, escalas (TypeScript,
   Hono, Supabase, Flutter).
 - **Servidores**: VPS Linux e Docker.
-- **Treinamento operacional**: simuladores e ferramentas para salvamento veicular, APH e
-  rotina administrativa.
 
 ### Projetos abertos
 
