@@ -2,8 +2,8 @@
 
 Belo Horizonte, MG. Faço sites, sistemas e cuido dos servidores onde eles rodam.
 
-- **Sites** para pequenos negócios e escritórios, com SEO pensado para o Google no Brasil.
-- **Sistemas** internos e apps web: painéis, CRMs, check-in, escalas.
+- **Sites** para pequenos negócios e escritórios.
+- **Sistemas** internos e apps web: painéis, CRMs, check-in, escalas, pagamentos e IA.
 - **Servidores**: VPS Linux e Docker.
 
 ### Projetos abertos
